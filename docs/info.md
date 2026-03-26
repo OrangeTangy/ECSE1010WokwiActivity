@@ -9,11 +9,19 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Takes 2 inputs into an AND gate and outputs to an LED
 
 ## How to test
 
-Explain how to use your project
+Switch inputs IN0(A) and IN1(B) to test
+
+A B | Out
+0 0 |  0
+0 1 |  0
+1 0 |  0
+1 1 |  1
+
+
 
 ## External hardware
 
